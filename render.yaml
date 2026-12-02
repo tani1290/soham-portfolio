@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: soham-portfolio
+    runtime: static
+    branch: main
+    buildCommand: echo "Using prebuilt production files"
+    staticPublishPath: .
+    autoDeploy: true
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
